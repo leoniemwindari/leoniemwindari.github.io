@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leonie M. Windari | Data Analyst</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1d3153;--blue:#4a90d9;--pale:#e6effa;--cream:#fdf3dc;--bg:#fbfaf9}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--navy);line-height:1.6}
+main,nav{max-width:1100px;margin:auto;padding:0 24px}
+a{color:inherit;text-decoration:none}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:20px}
+nav div{display:flex;gap:24px;flex-wrap:wrap}
+section{padding:56px 0;border-bottom:1px solid #e8e8ee}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:0 0 16px}
+mark{background:linear-gradient(transparent 70%,#fbe7b0 70%);color:inherit}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px;align-items:center}
+.btn{display:inline-block;background:var(--navy);color:#fff;padding:12px 22px;border-radius:10px;margin-right:8px}
+.panel{background:#fff;border:1px solid #e5e9f0;border-radius:16px;padding:20px}
+svg{width:100%;height:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+.card{background:var(--pale);border-radius:14px;padding:20px}
+.card:nth-child(even){background:var(--cream)}
+</style>
+</head>
+<body>
+
+<nav>
+  <strong>cherrys me.</strong>
+  <div><a href="#projects">Projects</a><a href="#about">About</a><a href="mailto:leoniemwindari98@gmail.com">Let's connect</a></div>
+</nav>
+
+<main>
+<!-- 1. TOP SECTION: edit the words between the tags -->
+<section class="two">
+  <div>
+    <h1>Turning data into decisions that create <mark>business impact.</mark></h1>
+    <p>I solve business problems with data, from analysis and visualization to predictive insights.</p>
+    <a class="btn" href="#projects">Explore projects</a><a href="#about">About me</a>
+  </div>
+  <div class="panel">
+    <strong>Customer growth (sample data)</strong>
+    <svg viewBox="0 0 400 180" role="img" aria-label="Sample customer growth from January to June">
+      <polyline fill="none" stroke="#4a90d9" stroke-width="4" points="20,115 92,130 164,100 236,85 308,60 380,30"/>
+      <g font-size="13" fill="#667"><text x="10" y="170">Jan</text><text x="82" y="170">Feb</text><text x="154" y="170">Mar</text><text x="226" y="170">Apr</text><text x="298" y="170">May</text><text x="365" y="170">Jun</text></g>
+    </svg>
+  </div>
+</section>
+
+<!-- 2. PROJECTS: to add one, copy a whole <a class="card"> ... </a> block and paste it -->
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="cards">
+    <a class="card" href="https://leoniemwindari.wordpress.com/2021/09/23/superstore-sales-eu-dashboard/">
+      <h3>Superstore Sales EU</h3><p>Sales dashboard</p>
+    </a>
+    <a class="card" href="https://leoniemwindari.wordpress.com/2021/02/05/credit-card-fraud-detection/">
+      <h3>Credit card fraud detection</h3><p>Machine learning</p>
+    </a>
+    <a class="card" href="https://leoniemwindari.wordpress.com/2021/01/21/super-store-review-company-discount-policy/">
+      <h3>Discount policy review</h3><p>Business analysis</p>
+    </a>
+  </div>
+</section>
+
+<!-- 3. ABOUT -->
+<section id="about">
+  <h2>About me</h2>
+  <p>I'm Leonie, a data analyst based in Jakarta. I moved into data from chemical engineering, and I work with Tableau, Looker, Power BI, Metabase, BigQuery, Databricks and Redshift.</p>
+  <a class="btn" href="https://www.linkedin.com/in/leonie-mahardhikaputri-windari-3a53a7190/">LinkedIn</a>
+  <a class="btn" href="https://github.com/leoniemwindari">GitHub</a>
+</section>
+</main>
+</body>
+</html>
